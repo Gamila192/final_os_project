@@ -5,7 +5,7 @@
 using namespace std;
 
 void clearScreen() {
-    system("clear"); // For Linux/WSL
+    system("cls"); 
 }
 
 void printTitle() {
@@ -34,8 +34,8 @@ int main() {
         switch (choice) {
 
             case 1:
-                system("./server");
-                system("./client");
+                system("server.exe");
+                system("client.exe");
                 break;
 
     
